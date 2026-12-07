@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — iQran</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    header {
+      background: #0F0B1F;
+      color: #fff;
+      padding: 40px 24px;
+      text-align: center;
+    }
+    header h1 { font-size: 28px; margin-bottom: 6px; }
+    header p { font-size: 14px; opacity: 0.7; }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 32px 0 10px;
+      color: #0F0B1F;
+      border-left: 4px solid #6C63FF;
+      padding-left: 12px;
+    }
+    p { margin-bottom: 12px; font-size: 15px; }
+    ul { margin: 8px 0 12px 20px; }
+    ul li { margin-bottom: 6px; font-size: 15px; }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 8px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #888;
+      padding: 24px;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kebijakan Privasi</h1>
+  <p>iQran — Aplikasi Al-Qur'an &nbsp;|&nbsp; Berlaku sejak 7 Desember 2026</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <p>
+      Aplikasi <strong>iQran</strong> dikembangkan oleh <strong>Baban Misbahudin</strong> sebagai aplikasi Al-Qur'an pribadi
+      untuk muraja'ah harian. Kebijakan privasi ini menjelaskan informasi apa yang kami kumpulkan,
+      bagaimana kami menggunakannya, dan hak-hak Anda sebagai pengguna.
+    </p>
+  </div>
+
+  <h2>1. Informasi yang Dikumpulkan</h2>
+  <div class="card">
+    <p><strong>Untuk membaca Al-Qur'an, murottal, dan setoran hafalan, iQran tidak mengumpulkan atau mengirim data pribadi Anda ke server kami.</strong> Pengecualian hanya fitur Guru Ngaji dan Qori Indonesia (bagian di bawah).</p>
+    <p>Semua data disimpan secara lokal di perangkat Anda, meliputi:</p>
+    <ul>
+      <li>Posisi bacaan terakhir (surah dan ayat)</li>
+      <li>Riwayat bacaan harian dan target ayat</li>
+      <li>Daftar surah yang di-bookmark</li>
+      <li>Pengaturan aplikasi (ukuran font, tema, pilihan qari)</li>
+      <li>Cache data Al-Qur'an untuk penggunaan offline</li>
+    </ul>
+    <p>Data ini hanya tersimpan di perangkat Anda dan tidak dapat diakses oleh siapa pun selain Anda.</p>
+  </div>
+
+  <h2>Fitur Guru Ngaji &amp; Qori Indonesia</h2>
+  <div class="card">
+    <p><strong>Mencari guru</strong> (tanpa akun): lokasi perkiraan perangkat dikirim ke server kami hanya untuk menghitung jarak, dan tidak disimpan.</p>
+    <p><strong>Mendaftar sebagai guru</strong> (18 tahun ke atas, masuk dengan akun Google): kami menyimpan alamat email akun, nama, jenis (ikhwan/akhwat), keahlian, pengalaman, nomor WhatsApp, kecamatan/kota, dan lokasi yang dibulatkan (sekitar 1 km). Setelah disetujui, data profil dan nomor WhatsApp ditampilkan kepada pengguna di sekitar. Titik lokasi dan email tidak ditampilkan.</p>
+    <p><strong>Daftar jadi Qori, atau direkam di studio admin dengan persetujuan Anda (Qori Indonesia)</strong>: rekaman suara bacaan Anda, beserta nama, kecamatan/kota, tempat belajar (opsional), surah, tahun lahir, dan nomor WhatsApp, disimpan di server yang sama untuk ditinjau. Pengirim harus berusia 18 tahun ke atas. Tahun lahir dan nomor WhatsApp hanya dilihat admin dan tidak ditampilkan. Hanya setelah disetujui rekaman dapat didengar pengguna lain. Anda bisa menghapusnya kapan saja. (Ini berbeda dengan Setoran Hafalan, yang rekamannya tidak pernah dikirim.)</p>
+    <p><strong>Laporan</strong> terhadap suatu profil atau rekaman disimpan beserta isi alasannya.</p>
+    <p>Data disimpan di layanan Supabase (server Singapura). Hapus akun dan seluruh data lewat tombol <em>Hapus akun &amp; data saya</em> di halaman pendaftaran Guru Ngaji atau Daftar jadi Qori, atau kirim permintaan ke babanmisbahudin@gmail.com.</p>
+  </div>
+
+  <h2>2. Izin yang Diminta</h2>
+  <div class="card">
+    <ul>
+      <li>
+        <strong>Internet</strong> — Untuk mengambil data Al-Qur'an dan streaming audio murottal
+        dari API publik <em>equran.id</em>.
+      </li>
+      <li>
+        <strong>Wake Lock &amp; Foreground Service</strong> — Agar audio murottal tetap berjalan
+        saat layar mati atau aplikasi diminimalkan.
+      </li>
+      <li>
+        <strong>Lokasi perkiraan</strong> — Hanya diminta saat Anda mencari atau mendaftar Guru Ngaji.
+      </li>
+      <li>
+        <strong>Mikrofon</strong> — Hanya digunakan saat Anda menekan tombol rekam. Di fitur
+        Setoran Hafalan, rekaman diperiksa langsung di perangkat oleh model AI, tidak dikirim
+        ke server mana pun, dan dihapus segera setelah diperiksa; yang disimpan hanya hasil
+        penilaian (nilai dan kata yang salah) di perangkat Anda. Di <em>Daftar jadi Qori</em>,
+        rekaman contoh dikirim ke server kami hanya bila Anda menekan tombol kirim.
+      </li>
+    </ul>
+  </div>
+
+  <h2>3. Layanan Pihak Ketiga</h2>
+  <div class="card">
+    <p>Aplikasi menggunakan layanan berikut untuk mengambil konten Al-Qur'an:</p>
+    <ul>
+      <li><strong>equran.id</strong> — API publik untuk teks Al-Qur'an (Arab, latin, terjemahan)</li>
+      <li><strong>cdn.equran.id</strong> — CDN audio murottal per surah</li>
+      <li><strong>Google Fonts</strong> — Font tipografi (diunduh saat pertama kali digunakan)</li>
+    </ul>
+    <p>
+      Fitur Setoran Hafalan mengunduh satu kali file model AI
+      <em>tarteel-ai/whisper-base-ar-quran</em> (lisensi Apache-2.0) dari server unduhan kami.
+      Unduhan ini tidak mengirim data pribadi apa pun.
+    </p>
+    <p>
+      Layanan-layanan di atas memiliki kebijakan privasi masing-masing. Kami tidak mengontrol
+      data yang mungkin dikumpulkan oleh layanan tersebut.
+    </p>
+  </div>
+
+  <h2>4. Donasi</h2>
+  <div class="card">
+    <p>
+      Fitur "Dukung iQran" bersifat sukarela. Aplikasi hanya menampilkan nomor e-wallet dan
+      rekening bank pengembang yang dapat Anda salin, serta tautan ke platform eksternal
+      <strong>Saweria</strong>. iQran tidak memproses pembayaran dan tidak mengumpulkan data
+      keuangan apa pun. Transfer dilakukan lewat aplikasi bank/e-wallet Anda sendiri, dan data yang
+      Anda masukkan di Saweria tunduk pada kebijakan privasi Saweria, bukan kebijakan ini.
+    </p>
+  </div>
+
+  <h2>5. Keamanan Data</h2>
+  <div class="card">
+    <p>
+      Selain data Guru Ngaji dan Qori Indonesia, data disimpan lokal di perangkat Anda sehingga keamanannya bergantung pada
+      perangkat Anda sendiri. Kami menyarankan untuk menggunakan kunci layar pada perangkat Anda.
+    </p>
+  </div>
+
+  <h2>6. Privasi Anak-anak</h2>
+  <div class="card">
+    <p>
+      Aplikasi iQran tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah
+      usia 13 tahun. Pendaftaran akun hanya untuk guru ngaji dan qori berusia 18 tahun ke atas. Anak yang belajar
+      dengan guru dari aplikasi ini sebaiknya didampingi orang tua.
+    </p>
+  </div>
+
+  <h2>7. Perubahan Kebijakan Privasi</h2>
+  <div class="card">
+    <p>
+      Kami dapat memperbarui kebijakan privasi ini dari waktu ke waktu. Perubahan akan diinformasikan
+      melalui pembaruan aplikasi di Google Play Store. Tanggal "Berlaku sejak" di bagian atas halaman
+      ini akan diperbarui sesuai.
+    </p>
+  </div>
+
+  <h2>8. Hubungi Kami</h2>
+  <div class="card">
+    <p>Jika Anda memiliki pertanyaan mengenai kebijakan privasi ini, silakan hubungi:</p>
+    <ul>
+      <li><strong>Nama:</strong> Baban Misbahudin</li>
+      <li><strong>Email:</strong> babanmisbahudin@gmail.com</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  &copy; 2026 iQran — Baban Misbahudin. Semua hak dilindungi.
+</footer>
+
+</body>
+</html>
